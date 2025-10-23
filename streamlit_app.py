@@ -9,7 +9,7 @@ import json
 # This is the URL for the backend.
 # For local testing, it's http://127.0.0.1:5000
 # For deployment, this MUST be changed to your public backend URL.
-BACKEND_URL = "http://127.0.0.1:5000" 
+BACKEND_URL = "https://image-segmentation-1-iadd.onrender.com" 
 
 # --- API Functions ---
 
@@ -324,4 +324,5 @@ if "logged_in" not in st.session_state:
 if st.session_state.logged_in:
     show_segmentation_tool()
 else:
+
     show_login_page()
