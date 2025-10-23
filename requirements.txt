@@ -1,0 +1,17 @@
+# Backend
+flask
+flask_sqlalchemy
+werkzeug
+flask_cors
+gunicorn # For production deployment
+psycopg2-binary # For PostgreSQL in production
+
+# Frontend
+streamlit
+requests
+
+# ML & Image Processing
+numpy
+opencv-python-headless
+scikit-learn
+Pillow
