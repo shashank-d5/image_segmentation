@@ -286,8 +286,11 @@ def index():
     return "Flask Backend is running."
 
 # --- Main execution ---
+# --- Create tables ---
+# This code will now run when Render deploys the app
+with app.app_context():
+    db.create_all()
+
+# --- Main execution (for local only) ---
 if __name__ == '__main__':
-    # Create database tables if they don't exist
-    with app.app_context():
-        db.create_all()
     app.run(debug=True, port=5000)
